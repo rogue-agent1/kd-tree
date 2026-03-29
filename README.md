@@ -1,8 +1,6 @@
 # kd-tree
 
-K-dimensional tree for nearest neighbor search.""".
-
-Zero dependencies. Python 3.8+.
+k-d tree for spatial search. Zero-dependency, single-file Python CLI.
 
 ## Usage
 
